@@ -1,3 +1,3 @@
 <ul>
-    <li>[Home](https://github.com/UserXXX/Claw/wiki)</li>
+    <li><a href="https://github.com/UserXXX/Claw/wiki">Home</a></li>
 </ul>
