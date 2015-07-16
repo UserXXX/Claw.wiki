@@ -7,6 +7,7 @@ There is no warranty of any kind, that this documentation is complete and/or cor
 The profile files are UTF-16 encoded in little endian order. It is not known if any other encoding works.
 
 ## Nodes
+### General structure
 The profiles are stored hierarchical in a tree structure. A node consists of the following parts:
 * Start symbol ([)
 * Node name
@@ -39,11 +40,24 @@ If the node is a data node, the end symbol is placed in the next line and indent
        [[blast=98d35493-f4dc-439e-bedc-060d3ae00449
     data<X
     ... some data ...
+    >
       ]
 
 Each child node is indented for two spaces.
 
 **Be aware:** Nodes do **not** have any text values. The only way to store information (except the tree structure itself) is using attributes.
+
+### Data nodes
+Data nodes are nodes that contain a special attribute, the "data" attribute. Data nodes are not allowed to have any attributes except the data attribute and their tag. They are not allowed to have any child nodes.
+An example for a data node is:
+
+       [[blast=98d35493-f4dc-439e-bedc-060d3ae00449
+    data<X
+    ... some data ...
+    >
+      ]
+
+X is the length of the data including line breaks and carriage returns (\n and \r). Each data line consists of 76 charcaters plus carriage return and newline. The whole data<...> block is not indented, only the other lines are indented.
 
 # Document structure
 The document can be divided into three different parts:
