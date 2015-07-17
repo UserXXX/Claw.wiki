@@ -1,4 +1,4 @@
-The profile node os the root node of each document.
+The profile node is the root node of each document.
 
 ### Example
     [profile=Name version=0x00000005
