@@ -11,4 +11,4 @@ Not allowed.
 None.
 
 ### Child nodes
-* Any number of [blast nodes](https://github.com/UserXXX/Claw/wiki/Blast_Node)
+* Any number of [blast nodes](https://github.com/UserXXX/Claw/wiki/Blast-Node)
