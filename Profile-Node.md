@@ -14,4 +14,4 @@ The profile version, this is always 5, encoded in hex.
 ### Child nodes
 * Controllers Node
 * Commands Node
-* Blasts Node (optional)
+* [Blasts Node (optional)](https://github.com/UserXXX/Claw/wiki/Blasts-Node)
