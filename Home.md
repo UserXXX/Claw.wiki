@@ -7,3 +7,9 @@ Claw is an editor for the profile files used by MadCatz hardware. These files co
 - Managing a "database" of commands, macros and images that can be im- and exported to profiles
 
 Any ideas or are you wishing a feature? [Open an issue](https://github.com/UserXXX/Claw/issues)!
+
+# Development state
+![Claws Icon View](https://dl.dropboxusercontent.com/u/79973663/Claw/Claw1.png)
+Until now the following features have been implemented:
+* (Parts of) a fancy UI
+* Opening profiles (including profile validation)
