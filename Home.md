@@ -1,4 +1,4 @@
-Claw is an editor for the profile files used by MadCatz hardware. These files configure the effect of buttons, scroll wheels and so on. The files are written in plain text and contain a node structure, for further details see [The pr0 file format](https://github.com/UserXXX/Claw/wiki/The-pr0-file-format).
+Claw is an editor for the profile files used by MadCatz hardware. These files configure the effect of buttons, scroll wheels and so on. The files are written in plain text and contain a node structure, for further details on the file format see [The pr0 file format](https://github.com/UserXXX/Claw/wiki/The-pr0-file-format).
 
 # Planned features
 - Creating/editing/deleting commands and macros
