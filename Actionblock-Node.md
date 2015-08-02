@@ -17,4 +17,4 @@ If this is not specified, all key strikes will be performed simultaneously. If t
 Optional. Valid values are "repeat" and "release". What is given here is determined by the structure of the parent [actioncommand node](https://github.com/UserXXX/Claw/wiki/Actioncommand-Node), see the child nodes section for details.
 
 ### Child nodes
-* Any number of action nodes
+* Any number of [action nodes](https://github.com/UserXXX/Claw/wiki/Action-Node)
