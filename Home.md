@@ -13,4 +13,5 @@ Any ideas or are you wishing a feature? [Open an issue](https://github.com/UserX
 Until now the following features have been implemented:
 * (Parts of) a fancy UI
 * Managing profiles (opening/saving/closing/validating profiles)
-* Adding icons to profiles
+* Managing icons in profiles
+* Managing commands in profiles (adding/deleting/renaming/changing icon)
