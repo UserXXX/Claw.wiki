@@ -9,6 +9,8 @@
                 <ul>
                     <li><a href="https://github.com/UserXXX/Claw/wiki/The-pr0-file-format">General</a></li>
                     <li><a href="https://github.com/UserXXX/Claw/wiki/Profile-Node">Node: Profile</a></li>
+                    <li><a href="https://github.com/UserXXX/Claw/wiki/Commands-Node">Node: Commands</a></li>
+                    <li><a href="https://github.com/UserXXX/Claw/wiki/Actioncommand-Node">Node: Actioncommand</a></li>
                     <li><a href="https://github.com/UserXXX/Claw/wiki/Blasts-Node">Node: Blasts</a></li>
                     <li><a href="https://github.com/UserXXX/Claw/wiki/Blast-Node">Node: Blast</a></li>
                 </ul>
