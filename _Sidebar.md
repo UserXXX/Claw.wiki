@@ -11,6 +11,8 @@
                     <li><a href="https://github.com/UserXXX/Claw/wiki/Profile-Node">Node: Profile</a></li>
                     <li><a href="https://github.com/UserXXX/Claw/wiki/Commands-Node">Node: Commands</a></li>
                     <li><a href="https://github.com/UserXXX/Claw/wiki/Actioncommand-Node">Node: Actioncommand</a></li>
+                    <li><a href="https://github.com/UserXXX/Claw/wiki/Actionblock-Node">Node: Actionblock</a></li>
+                    <li><a href="https://github.com/UserXXX/Claw/wiki/Action-Node">Node: Action</a></li>
                     <li><a href="https://github.com/UserXXX/Claw/wiki/Blasts-Node">Node: Blasts</a></li>
                     <li><a href="https://github.com/UserXXX/Claw/wiki/Blast-Node">Node: Blast</a></li>
                 </ul>
