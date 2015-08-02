@@ -11,4 +11,4 @@ Not allowed.
 None.
 
 ### Child nodes
-* Any number of action command nodes
+* Any number of [actioncommand nodes](https://github.com/UserXXX/Claw/wiki/Actioncommand-Node)
