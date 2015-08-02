@@ -6,8 +6,10 @@ The actionblock node is a container node for actions (single key presses).
 
 ### Tag
 Optional. The only valid value, if specified is "macro":
+
     [actionblock=macro
     ...]
+
 If this is not specified, all key strikes will be performed simultaneously. If this is specified, the child nodes of this nodde may specify more information of order and duration the keys are held pressed.
 
 ### Attributes
