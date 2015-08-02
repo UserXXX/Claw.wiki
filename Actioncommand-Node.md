@@ -18,10 +18,10 @@ Optional. Specifies the [UUID](https://en.wikipedia.org/wiki/Universally_unique_
 Actioncommand nodes appear in two variants: simple and advanced.
 
 #### Simple
-Exactly one actionblock node without a type attribute (the default will be used, what is "pressed").
+Exactly one [actionblock node](https://github.com/UserXXX/Claw/wiki/Actionblock-Node) without a type attribute (the default will be used, what is "pressed").
 
 #### Advanced
-Exactly three actionblock nodes:
+Exactly three [actionblock nodes](https://github.com/UserXXX/Claw/wiki/Actionblock-Node):
 * The first one has no type attribute set (see simple)
 * The second has the type attribute set to "repeat"
 * The third has the type attribute set to "release"
