@@ -13,7 +13,7 @@ A [UUID](https://en.wikipedia.org/wiki/Universally_unique_identifier) used to id
 
 ### Attributes
 #### data
-Contains a [Base64](https://en.wikipedia.org/wiki/Base64) encoded [PNG image](https://en.wikipedia.org/wiki/Portable_Network_Graphics).
+Contains a [Base64](https://en.wikipedia.org/wiki/Base64) encoded [PNG image](https://en.wikipedia.org/wiki/Portable_Network_Graphics). The maximum allowed size is 97x72 pixel. If the icon is larger, the default icon is used (at least on Strike 7).
 
 ### Child nodes
 None allowed.
