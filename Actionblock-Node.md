@@ -10,7 +10,7 @@ Optional. The only valid value, if specified is "macro":
     [actionblock=macro
     ...]
 
-If this is not specified, all key strikes will be performed simultaneously. If this is specified, the child nodes of this nodde may specify more information of order and duration the keys are held pressed.
+If this is specified, a single interaction with the device control will cause the driver to execute the actions programmed. If this is not specified, the actions are executed until the control is released. In other words: If you release the control while the programmed sequence gets executed, it will be interrupted.
 
 ### Attributes
 #### type
