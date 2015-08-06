@@ -12,4 +12,4 @@ Required. A unique number identifying the control, encoded in hex.
 The name of the control.
 
 ### Child nodes
-Exactly two mouseaxis nodes, the first is named "X Axis" and the second "Y Axis".
+Exactly two [mouseaxis nodes](https://github.com/UserXXX/Claw/wiki/Mouseaxis-Node), the first is named "X Axis" and the second "Y Axis".
