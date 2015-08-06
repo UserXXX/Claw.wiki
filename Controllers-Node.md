@@ -11,4 +11,4 @@ Not allowed.
 None.
 
 ### Child nodes
-* At least one and at most any number of controller nodes.
+* At least one and at most any number of [controller nodes](https://github.com/UserXXX/Claw/wiki/Controller-Node).
