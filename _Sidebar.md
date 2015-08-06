@@ -17,6 +17,9 @@
                     <li><a href="https://github.com/UserXXX/Claw/wiki/Mouseaxis-Node">Node: Mouseaxis</a></li>
                     <li><a href="https://github.com/UserXXX/Claw/wiki/Button-Node">Node: Button</a></li>
                     <li><a href="https://github.com/UserXXX/Claw/wiki/Slider-Node">Node: Slider</a></li>
+                    <li><a href="https://github.com/UserXXX/Claw/wiki/Shifts-Node">Node: Shifts</a></li>
+                    <li><a href="https://github.com/UserXXX/Claw/wiki/Shift-Node">Node: Shift</a></li>
+                    <li><a href="https://github.com/UserXXX/Claw/wiki/Assignments-Node">Node: Assignments</a></li>
                     <li><a href="https://github.com/UserXXX/Claw/wiki/Commands-Node">Node: Commands</a></li>
                     <li><a href="https://github.com/UserXXX/Claw/wiki/Actioncommand-Node">Node: Actioncommand</a></li>
                     <li><a href="https://github.com/UserXXX/Claw/wiki/Actionblock-Node">Node: Actionblock</a></li>
