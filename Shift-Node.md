@@ -17,4 +17,4 @@ The shifts name.
 ### Child nodes
 In this order:
 * One selectionset node (required), this node contains the information neccesary to determine the active mode by the state of the device.
-* One assignments node (optional)
+* One [assignments node (optional)](https://github.com/UserXXX/Claw/wiki/Assignments-Node)
