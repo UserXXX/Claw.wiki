@@ -12,6 +12,6 @@ The tag specifies the name of the profile. The MadCatz profile editor sets this 
 The profile version, this is always 5, encoded in hex.
 
 ### Child nodes
-* Controllers Node
+* [Controllers Node](https://github.com/UserXXX/Claw/wiki/Controllers-Node)
 * [Commands Node (optional)](https://github.com/UserXXX/Claw/wiki/Commands-Node)
 * [Blasts Node (optional)](https://github.com/UserXXX/Claw/wiki/Blasts-Node)
