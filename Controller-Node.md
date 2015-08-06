@@ -21,7 +21,7 @@ Required. Specifies the type of devices contained in the profile. Valid values a
 
 ### Child nodes
 In the following order:
-* One member node, which depends on the tag of this node.
+* One [member node](https://github.com/UserXXX/Claw/wiki/Member-Node), which depends on the tag of this node.
 * One controls node.
 * One shifts node.
-* Any number of member nodes specifying additional group members (that also depend on the tag of this node).
+* Any number of [member nodes](https://github.com/UserXXX/Claw/wiki/Member-Node) specifying additional group members (that also depend on the tag of this node).
