@@ -12,6 +12,7 @@
                     <li><a href="https://github.com/UserXXX/Claw/wiki/Controllers-Node">Node: Controllers</a></li>
                     <li><a href="https://github.com/UserXXX/Claw/wiki/Controller-Node">Node: Controller</a></li>
                     <li><a href="https://github.com/UserXXX/Claw/wiki/Member-Node">Node: Member</a></li>
+                    <li><a href="https://github.com/UserXXX/Claw/wiki/Controls-Node">Node: Controls</a></li>
                     <li><a href="https://github.com/UserXXX/Claw/wiki/Mousepointer-Node">Node: Mousepointer</a></li>
                     <li><a href="https://github.com/UserXXX/Claw/wiki/Mouseaxis-Node">Node: Mouseaxis</a></li>
                     <li><a href="https://github.com/UserXXX/Claw/wiki/Button-Node">Node: Button</a></li>
