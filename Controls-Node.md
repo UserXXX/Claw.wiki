@@ -12,7 +12,7 @@ None allowed.
 
 ### Child nodes
 Any number of the following nodes. The collection doesn't need to be ordered:
-* Mousepointer node
-* Mouseaxis node
-* Button node
-* Slider node
+* [Mousepointer node](https://github.com/UserXXX/Claw/wiki/Mousepointer-Node)
+* [Mouseaxis node](https://github.com/UserXXX/Claw/wiki/Mouseaxis-Node)
+* [Button node](https://github.com/UserXXX/Claw/wiki/Button-Node)
+* [Slider node](https://github.com/UserXXX/Claw/wiki/Slider-Node)
