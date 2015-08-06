@@ -23,5 +23,5 @@ Required. Specifies the type of devices contained in the profile. Valid values a
 In the following order:
 * One [member node](https://github.com/UserXXX/Claw/wiki/Member-Node), which depends on the tag of this node.
 * One [controls node](https://github.com/UserXXX/Claw/wiki/Controls-Node).
-* One shifts node.
+* One [shifts node](https://github.com/UserXXX/Claw/wiki/Shifts-Node).
 * Any number of [member nodes](https://github.com/UserXXX/Claw/wiki/Member-Node) specifying additional group members (that also depend on the tag of this node).
