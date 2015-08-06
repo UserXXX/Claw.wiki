@@ -11,4 +11,4 @@ Not allowed.
 None allowed.
 
 ### Child nodes
-Any number of shift nodes. The number of shift nodes is determined by the kind of device (i.e. the Mad Catz R.A.T.9 has 3 modes and thus 3 shift nodes).
+Any number of [shift nodes](https://github.com/UserXXX/Claw/wiki/Shift-Node). The number of [shift nodes](https://github.com/UserXXX/Claw/wiki/Shift-Node) is determined by the kind of device (i.e. the Mad Catz R.A.T.9 has 3 modes and thus 3 shift nodes).
