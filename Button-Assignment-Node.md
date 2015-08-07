@@ -20,4 +20,4 @@ Required. The role of the assignment. Possible values are:
 Optional. Specifies the name of the button control. This is the same as the one in the [button node](https://github.com/UserXXX/Claw/wiki/Button-Node), not sure what it is used for.
 
 ### Child nodes
-Exactly one bands node.
+Exactly one [bands node](https://github.com/UserXXX/Claw/wiki/Bands-Node).
