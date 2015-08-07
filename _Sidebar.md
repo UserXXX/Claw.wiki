@@ -20,6 +20,11 @@
                     <li><a href="https://github.com/UserXXX/Claw/wiki/Shifts-Node">Node: Shifts</a></li>
                     <li><a href="https://github.com/UserXXX/Claw/wiki/Shift-Node">Node: Shift</a></li>
                     <li><a href="https://github.com/UserXXX/Claw/wiki/Assignments-Node">Node: Assignments</a></li>
+                    <li><a href="https://github.com/UserXXX/Claw/wiki/Mousepointer-Assignment-Node">Assignment node: Mousepointer</a></li>
+                    <li><a href="https://github.com/UserXXX/Claw/wiki/Mouseaxis-Assignment-Node">Assignment node: Mouseaxis</a></li>
+                    <li><a href="https://github.com/UserXXX/Claw/wiki/Button-Assignment-Node">Assignment node: Button</a></li>
+                    <li><a href="https://github.com/UserXXX/Claw/wiki/Bands-Node">Node: Bands</a></li>
+                    <li><a href="https://github.com/UserXXX/Claw/wiki/Band-Node">Node: Band</a></li>
                     <li><a href="https://github.com/UserXXX/Claw/wiki/Commands-Node">Node: Commands</a></li>
                     <li><a href="https://github.com/UserXXX/Claw/wiki/Actioncommand-Node">Node: Actioncommand</a></li>
                     <li><a href="https://github.com/UserXXX/Claw/wiki/Actionblock-Node">Node: Actionblock</a></li>
