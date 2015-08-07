@@ -12,5 +12,5 @@ None allowed.
 
 ### Child nodes
 Any number of the following nodes in any order (also mixed):
-* Mousepointer assignment node
-* Button assignment node
+* [Mousepointer assignment node](https://github.com/UserXXX/Claw/wiki/Mousepointer-Assignment-Node)
+* [Button assignment node](https://github.com/UserXXX/Claw/wiki/Button-Assignment-Node)
