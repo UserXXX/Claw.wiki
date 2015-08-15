@@ -15,3 +15,4 @@ Until now the following features have been implemented:
 * Managing profiles (opening/saving/closing/validating profiles)
 * Managing icons in profiles
 * Managing commands in profiles (adding/deleting/renaming/changing icon)
+* Assigning commands to device buttons
