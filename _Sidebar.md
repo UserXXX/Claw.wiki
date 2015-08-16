@@ -28,6 +28,7 @@
                     <li><a href="https://github.com/UserXXX/Claw/wiki/Band-Node">Node: Band</a></li>
                     <li><a href="https://github.com/UserXXX/Claw/wiki/Commands-Node">Node: Commands</a></li>
                     <li><a href="https://github.com/UserXXX/Claw/wiki/Actioncommand-Node">Node: Actioncommand</a></li>
+                    <li><a href="https://github.com/UserXXX/Claw/wiki/Page-and-Usage-value-overview">Page and Usage value overview</a></li>
                     <li><a href="https://github.com/UserXXX/Claw/wiki/Actionblock-Node">Node: Actionblock</a></li>
                     <li><a href="https://github.com/UserXXX/Claw/wiki/Action-Node">Node: Action</a></li>
                     <li><a href="https://github.com/UserXXX/Claw/wiki/Blasts-Node">Node: Blasts</a></li>
