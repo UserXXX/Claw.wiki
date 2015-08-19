@@ -6,6 +6,46 @@ This page gives an overview of the keys, buttons and special event encoded thrio
 | ---- | ----- | ------------------------------------------------- | ----- |
 | 0x01 | 0x38  | Scroll wheel                                      | value set to 0x01 menas scroll up (away from user) and 0xFF means scroll down (towards user) |
 
+### Keyboard keys
+| Page | Usage | Key / Button / special function                   | Notes |
+| ---- | ----- | ------------------------------------------------- | ----- |
+| 0x07 | 0x04  | A                                                 |       |
+| 0x07 | 0x05  | B                                                 |       |
+| 0x07 | 0x06  | C                                                 |       |
+| 0x07 | 0x07  | D                                                 |       |
+| 0x07 | 0x08  | E                                                 |       |
+| 0x07 | 0x09  | F                                                 |       |
+| 0x07 | 0x0A  | G                                                 |       |
+| 0x07 | 0x0B  | H                                                 |       |
+| 0x07 | 0x0C  | I                                                 |       |
+| 0x07 | 0x0D  | J                                                 |       |
+| 0x07 | 0x0E  | K                                                 |       |
+| 0x07 | 0x0F  | L                                                 |       |
+| 0x07 | 0x10  | M                                                 |       |
+| 0x07 | 0x11  | N                                                 |       |
+| 0x07 | 0x12  | O                                                 |       |
+| 0x07 | 0x13  | P                                                 |       |
+| 0x07 | 0x14  | Q                                                 |       |
+| 0x07 | 0x15  | R                                                 |       |
+| 0x07 | 0x16  | S                                                 |       |
+| 0x07 | 0x17  | T                                                 |       |
+| 0x07 | 0x18  | U                                                 |       |
+| 0x07 | 0x19  | V                                                 |       |
+| 0x07 | 0x1A  | W                                                 |       |
+| 0x07 | 0x1B  | X                                                 |       |
+| 0x07 | 0x1C  | Z                                                 |       |
+| 0x07 | 0x1D  | Y                                                 |       |
+| 0x07 | 0x1E  | One (1)                                           |       |
+| 0x07 | 0x1F  | Two (2)                                           |       |
+| 0x07 | 0x20  | Three (3)                                         |       |
+| 0x07 | 0x21  | Four (4)                                          |       |
+| 0x07 | 0x22  | Five (5)                                          |       |
+| 0x07 | 0x23  | Six (6)                                           |       |
+| 0x07 | 0x24  | Seven (7)                                         |       |
+| 0x07 | 0x25  | Eight (8)                                         |       |
+| 0x07 | 0x26  | Nine (9)                                          |       |
+| 0x07 | 0x27  | Zero (0)                                          |       |
+
 ### Mouse buttons
 
 | Page | Usage | Key / Button / special function                   | Notes |
