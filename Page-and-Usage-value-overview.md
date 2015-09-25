@@ -64,6 +64,28 @@ This page gives an overview of the keys, buttons and special event encoded thrio
 | 0x07 | 0x38  |            | /                                                 | - for german keyboards (located on the main keyboard) |
 | 0x07 | 0x39  |            | Capslock (Caps)                                   |       |
 | 0x07 | 0x3A  |            | F1                                                |       |
+| 0x07 | 0x3B  |            | F2                                                |       |
+| 0x07 | 0x3C  |            | F3                                                |       |
+| 0x07 | 0x3D  |            | F4                                                |       |
+| 0x07 | 0x3E  |            | F5                                                |       |
+| 0x07 | 0x3F  |            | F6                                                |       |
+| 0x07 | 0x40  |            | F7                                                |       |
+| 0x07 | 0x41  |            | F8                                                |       |
+| 0x07 | 0x42  |            | F9                                                |       |
+| 0x07 | 0x43  |            | F10                                               |       |
+| 0x07 | 0x44  |            | F11                                               |       |
+| 0x07 | 0x45  |            | F12                                               |       |
+| 0x07 | 0x46  |            | Print                                             |       |
+| 0x07 | 0x47  |            | Scroll                                            |       |
+| 0x07 | 0x48  |            | Pause/Break or Num?                               | Check this! |
+| 0x07 | 0x49  |            | Insert                                            |       |
+| 0x07 | 0x4A  |            | Home                                              | Pos1 for german keyboards |
+| 0x07 | 0x4B  |            | Page Up                                           |       |
+| 0x07 | 0x4C  |            | Del                                               |       |
+| 0x07 | 0x4D  |            | End                                               |       |
+| 0x07 | 0x4E  |            | Page Down                                         |       |
+| 0x07 | 0x4F  |            | Right arrow                                       |       |
+| 0x07 | 0x50  |            | Left arrow                                        |       |
 
 ### Mouse buttons
 
