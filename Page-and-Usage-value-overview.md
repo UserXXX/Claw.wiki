@@ -86,6 +86,29 @@ This page gives an overview of the keys, buttons and special event encoded thrio
 | 0x07 | 0x4E  |            | Page Down                                         |       |
 | 0x07 | 0x4F  |            | Right arrow                                       |       |
 | 0x07 | 0x50  |            | Left arrow                                        |       |
+| 0x07 | 0x51  |            | Down arrow                                        |       |
+| 0x07 | 0x52  |            | Up arrow                                          |       |
+| 0x07 | 0x53  |            | Num?                                              | Check this! |
+| 0x07 | 0x54  |            | Numpad /                                          |       |
+| 0x07 | 0x55  |            | Numpad *                                          |       |
+| 0x07 | 0x56  |            | Numpad -                                          |       |
+| 0x07 | 0x57  |            | Numpad +                                          |       |
+| 0x07 | 0x58  |            | Numpad Enter                                      |       |
+| 0x07 | 0x59  |            | Numpad 1                                          |       |
+| 0x07 | 0x5A  |            | Numpad 2                                          |       |
+| 0x07 | 0x5B  |            | Numpad 3                                          |       |
+| 0x07 | 0x5C  |            | Numpad 4                                          |       |
+| 0x07 | 0x5D  |            | Numpad 5                                          |       |
+| 0x07 | 0x5E  |            | Numpad 6                                          |       |
+| 0x07 | 0x5F  |            | Numpad 7                                          |       |
+| 0x07 | 0x60  |            | Numpad 8                                          |       |
+| 0x07 | 0x61  |            | Numpad 9                                          |       |
+| 0x07 | 0x62  |            | Numpad 0                                          |       |
+| 0x07 | 0x63  |            | Numpad Del / Period                               |       |
+| 0x07 | 0x64  |            | Unknown                                           | < for german keyboards |
+| 0x07 | 0x65  |            | Menu (opens context menus)                        |       |
+| 0x07 | 0x66  |            | Power                                             |       |
+| 0x07 | 0x67  |            | Unknown                                           |       |
 
 ### Mouse buttons
 
