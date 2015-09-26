@@ -108,7 +108,20 @@ This page gives an overview of the keys, buttons and special event encoded thrio
 | 0x07 | 0x64  |            | Unknown                                           | < for german keyboards |
 | 0x07 | 0x65  |            | Menu (opens context menus)                        |       |
 | 0x07 | 0x66  |            | Power                                             |       |
-| 0x07 | 0x67  |            | Unknown                                           |       |
+| 0x07 | 0x67  |            | Unknown                                           | Keyboard dependant special key |
+| 0x07 | 0x68  |            | Unknown                                           | Keyboard dependant special key |
+| 0x07 | 0x69  |            | Unknown                                           | Keyboard dependant special key |
+| 0x07 | 0x6A  |            | Unknown                                           | Keyboard dependant special key |
+| 0x07 | 0x6B  |            | Unknown                                           | Keyboard dependant special key |
+| 0x07 | 0x6C  |            | Unknown                                           | Keyboard dependant special key |
+| 0x07 | 0x6D  |            | Unknown                                           | Keyboard dependant special key |
+| 0x07 | 0x6E  |            | Unknown                                           | Keyboard dependant special key |
+| 0x07 | 0x6F  |            | Unknown                                           | Keyboard dependant special key |
+| 0x07 | 0x70  |            | Unknown                                           | Keyboard dependant special key |
+| 0x07 | 0x71  |            | Unknown                                           | Keyboard dependant special key |
+| 0x07 | 0x72  |            | Unknown                                           | Keyboard dependant special key |
+| 0x07 | 0x73  |            | Unknown                                           | Keyboard dependant special key |
+| 0x07 | 0x85  |            | Unknown                                           | Keyboard dependant special key |
 
 ### Mouse buttons
 
