@@ -122,6 +122,23 @@ This page gives an overview of the keys, buttons and special event encoded thrio
 | 0x07 | 0x72  |            | Unknown                                           | Keyboard dependant special key |
 | 0x07 | 0x73  |            | Unknown                                           | Keyboard dependant special key |
 | 0x07 | 0x85  |            | Unknown                                           | Keyboard dependant special key |
+| 0x07 | 0x87  |            | Unknown                                           | Keyboard dependant special key |
+| 0x07 | 0x88  |            | Unknown                                           | Keyboard dependant special key |
+| 0x07 | 0x89  |            | Unknown                                           | Keyboard dependant special key |
+| 0x07 | 0x8A  |            | Unknown                                           | Keyboard dependant special key |
+| 0x07 | 0x8B  |            | Unknown                                           | Keyboard dependant special key |
+| 0x07 | 0x8C  |            | Unknown                                           | Keyboard dependant special key |
+| 0x07 | 0x92  |            | Unknown                                           | Keyboard dependant special key |
+| 0x07 | 0x93  |            | Unknown                                           | Keyboard dependant special key |
+| 0x07 | 0x94  |            | Unknown                                           | Keyboard dependant special key |
+| 0x07 | 0xE0  |            | Left Ctrl                                         |       |
+| 0x07 | 0xE1  |            | Left Shift                                        |       |
+| 0x07 | 0xE2  |            | Left Alt                                          |       |
+| 0x07 | 0xE3  |            | Left Windows                                      |       |
+| 0x07 | 0xE4  |            | Right Ctrl                                        |       |
+| 0x07 | 0xE5  |            | Right Shift / Fake Right Shift                    |       |
+| 0x07 | 0xE6  |            | Right Alt                                         |       |
+| 0x07 | 0xE7  |            | Right Windows                                     |       |
 
 ### Mouse buttons
 
