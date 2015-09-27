@@ -7,44 +7,45 @@ This page gives an overview of the keys, buttons and special event encoded thrio
 | 0x01 | 0x38  | Scroll wheel                                      | value set to 0x01 means scroll up (away from user) and 0xFF means scroll down (towards user) |
 
 ### Keyboard keys
-| Page | Usage | Print code (TODO) | Key / Button / special function                   | Notes |
+The given key is the key, the scan code is mapped to on an american keyboard.
+| Page | Usage | Print code | Key / Button / special function                   | Notes |
 | ---- | ----- | ---------- | ------------------------------------------------- | ----- |
-| 0x07 | 0x04  |            | A                                                 |       |
-| 0x07 | 0x05  |            | B                                                 |       |
-| 0x07 | 0x06  |            | C                                                 |       |
-| 0x07 | 0x07  |            | D                                                 |       |
-| 0x07 | 0x08  |            | E                                                 |       |
-| 0x07 | 0x09  |            | F                                                 |       |
-| 0x07 | 0x0A  |            | G                                                 |       |
-| 0x07 | 0x0B  |            | H                                                 |       |
-| 0x07 | 0x0C  |            | I                                                 |       |
-| 0x07 | 0x0D  |            | J                                                 |       |
-| 0x07 | 0x0E  |            | K                                                 |       |
-| 0x07 | 0x0F  |            | L                                                 |       |
-| 0x07 | 0x10  |            | M                                                 |       |
-| 0x07 | 0x11  |            | N                                                 |       |
-| 0x07 | 0x12  |            | O                                                 |       |
-| 0x07 | 0x13  |            | P                                                 |       |
-| 0x07 | 0x14  |            | Q                                                 |       |
-| 0x07 | 0x15  |            | R                                                 |       |
-| 0x07 | 0x16  |            | S                                                 |       |
-| 0x07 | 0x17  |            | T                                                 |       |
-| 0x07 | 0x18  |            | U                                                 |       |
-| 0x07 | 0x19  |            | V                                                 |       |
-| 0x07 | 0x1A  |            | W                                                 |       |
-| 0x07 | 0x1B  |            | X                                                 |       |
-| 0x07 | 0x1C  |            | Y                                                 | Z for german keyboards |
-| 0x07 | 0x1D  |            | Z                                                 | Y for german keyboards |
-| 0x07 | 0x1E  |            | One (1)                                           |       |
-| 0x07 | 0x1F  |            | Two (2)                                           |       |
-| 0x07 | 0x20  |            | Three (3)                                         |       |
-| 0x07 | 0x21  |            | Four (4)                                          |       |
-| 0x07 | 0x22  |            | Five (5)                                          |       |
-| 0x07 | 0x23  |            | Six (6)                                           |       |
-| 0x07 | 0x24  |            | Seven (7)                                         |       |
-| 0x07 | 0x25  |            | Eight (8)                                         |       |
-| 0x07 | 0x26  |            | Nine (9)                                          |       |
-| 0x07 | 0x27  |            | Zero (0)                                          |       |
+| 0x07 | 0x04  |    0x1E    | A                                                 |       |
+| 0x07 | 0x05  |    0x30    | B                                                 |       |
+| 0x07 | 0x06  |    0x2E    | C                                                 |       |
+| 0x07 | 0x07  |    0x20    | D                                                 |       |
+| 0x07 | 0x08  |    0x12    | E                                                 |       |
+| 0x07 | 0x09  |    0x21    | F                                                 |       |
+| 0x07 | 0x0A  |    0x22    | G                                                 |       |
+| 0x07 | 0x0B  |    0x23    | H                                                 |       |
+| 0x07 | 0x0C  |    0x17    | I                                                 |       |
+| 0x07 | 0x0D  |    0x24    | J                                                 |       |
+| 0x07 | 0x0E  |    0x25    | K                                                 |       |
+| 0x07 | 0x0F  |    0x26    | L                                                 |       |
+| 0x07 | 0x10  |    0x32    | M                                                 |       |
+| 0x07 | 0x11  |    0x31    | N                                                 |       |
+| 0x07 | 0x12  |    0x18    | O                                                 |       |
+| 0x07 | 0x13  |    0x19    | P                                                 |       |
+| 0x07 | 0x14  |    0x10    | Q                                                 |       |
+| 0x07 | 0x15  |    0x13    | R                                                 |       |
+| 0x07 | 0x16  |    0x1F    | S                                                 |       |
+| 0x07 | 0x17  |    0x14    | T                                                 |       |
+| 0x07 | 0x18  |    0x16    | U                                                 |       |
+| 0x07 | 0x19  |    0x2F    | V                                                 |       |
+| 0x07 | 0x1A  |    0x11    | W                                                 |       |
+| 0x07 | 0x1B  |    0x2D    | X                                                 |       |
+| 0x07 | 0x1C  |    0x15    | Y                                                 | Z for german keyboards |
+| 0x07 | 0x1D  |    0x2C    | Z                                                 | Y for german keyboards |
+| 0x07 | 0x1E  |    0x02    | One (1)                                           |       |
+| 0x07 | 0x1F  |    0x03    | Two (2)                                           |       |
+| 0x07 | 0x20  |    0x04    | Three (3)                                         |       |
+| 0x07 | 0x21  |    0x05    | Four (4)                                          |       |
+| 0x07 | 0x22  |    0x06    | Five (5)                                          |       |
+| 0x07 | 0x23  |    0x07    | Six (6)                                           |       |
+| 0x07 | 0x24  |    0x08    | Seven (7)                                         |       |
+| 0x07 | 0x25  |    0x09    | Eight (8)                                         |       |
+| 0x07 | 0x26  |    0x0A    | Nine (9)                                          |       |
+| 0x07 | 0x27  |    0x0B    | Zero (0)                                          |       |
 | 0x07 | 0x28  |            | Enter                                             |       |
 | 0x07 | 0x29  |            | Escape                                            |       |
 | 0x07 | 0x2A  |            | Backspace                                         |       |
