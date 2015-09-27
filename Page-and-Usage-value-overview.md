@@ -8,6 +8,7 @@ This page gives an overview of the keys, buttons and special event encoded thrio
 
 ### Keyboard keys
 The given key is the key, the scan code is mapped to on an american keyboard.
+
 | Page | Usage | Print code | Key / Button / special function                   | Notes |
 | ---- | ----- | ---------- | ------------------------------------------------- | ----- |
 | 0x07 | 0x04  |    0x1E    | A                                                 |       |
