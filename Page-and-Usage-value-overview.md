@@ -47,100 +47,100 @@ The given key is the key, the scan code is mapped to on an american keyboard.
 | 0x07 | 0x25  |    0x09    | Eight (8)                                         |       |
 | 0x07 | 0x26  |    0x0A    | Nine (9)                                          |       |
 | 0x07 | 0x27  |    0x0B    | Zero (0)                                          |       |
-| 0x07 | 0x28  |            | Enter                                             |       |
-| 0x07 | 0x29  |            | Escape                                            |       |
-| 0x07 | 0x2A  |            | Backspace                                         |       |
-| 0x07 | 0x2B  |            | Tabstop (Tab)                                     |       |
-| 0x07 | 0x2C  |            | Spacebar (Space)                                  |       |
-| 0x07 | 0x2D  |            | -                                                 | ß for german keyboards |
-| 0x07 | 0x2E  |            | =                                                 | Acute (´) for german keyboards |
-| 0x07 | 0x2F  |            | [                                                 | Ü for german keyboards |
-| 0x07 | 0x30  |            | ]                                                 | + for german keyboards (located on the main keyboard) |
-| 0x07 | 0x31  |            | \                                                 | # for german keyboards |
-| 0x07 | 0x32  |            | Unknown                                           |       |
-| 0x07 | 0x33  |            | ;                                                 | Ö for german keyboards |
-| 0x07 | 0x34  |            | "                                                 | Ä for german keyboards |
-| 0x07 | 0x35  |            | ´                                                 | ^ for german keyboards |
-| 0x07 | 0x36  |            | ,                                                 |       |
-| 0x07 | 0x37  |            | .                                                 |       |
-| 0x07 | 0x38  |            | /                                                 | - for german keyboards (located on the main keyboard) |
-| 0x07 | 0x39  |            | Capslock (Caps)                                   |       |
-| 0x07 | 0x3A  |            | F1                                                |       |
-| 0x07 | 0x3B  |            | F2                                                |       |
-| 0x07 | 0x3C  |            | F3                                                |       |
-| 0x07 | 0x3D  |            | F4                                                |       |
-| 0x07 | 0x3E  |            | F5                                                |       |
-| 0x07 | 0x3F  |            | F6                                                |       |
-| 0x07 | 0x40  |            | F7                                                |       |
-| 0x07 | 0x41  |            | F8                                                |       |
-| 0x07 | 0x42  |            | F9                                                |       |
-| 0x07 | 0x43  |            | F10                                               |       |
-| 0x07 | 0x44  |            | F11                                               |       |
-| 0x07 | 0x45  |            | F12                                               |       |
-| 0x07 | 0x46  |            | Print                                             |       |
-| 0x07 | 0x47  |            | Scroll                                            |       |
-| 0x07 | 0x48  |            | Pause/Break or Num?                               | Check this! |
-| 0x07 | 0x49  |            | Insert                                            |       |
-| 0x07 | 0x4A  |            | Home                                              | Pos1 for german keyboards |
-| 0x07 | 0x4B  |            | Page Up                                           |       |
-| 0x07 | 0x4C  |            | Del                                               |       |
-| 0x07 | 0x4D  |            | End                                               |       |
-| 0x07 | 0x4E  |            | Page Down                                         |       |
-| 0x07 | 0x4F  |            | Right arrow                                       |       |
-| 0x07 | 0x50  |            | Left arrow                                        |       |
-| 0x07 | 0x51  |            | Down arrow                                        |       |
-| 0x07 | 0x52  |            | Up arrow                                          |       |
-| 0x07 | 0x53  |            | Num?                                              | Check this! |
-| 0x07 | 0x54  |            | Numpad /                                          |       |
-| 0x07 | 0x55  |            | Numpad *                                          |       |
-| 0x07 | 0x56  |            | Numpad -                                          |       |
-| 0x07 | 0x57  |            | Numpad +                                          |       |
-| 0x07 | 0x58  |            | Numpad Enter                                      |       |
-| 0x07 | 0x59  |            | Numpad 1                                          |       |
-| 0x07 | 0x5A  |            | Numpad 2                                          |       |
-| 0x07 | 0x5B  |            | Numpad 3                                          |       |
-| 0x07 | 0x5C  |            | Numpad 4                                          |       |
-| 0x07 | 0x5D  |            | Numpad 5                                          |       |
-| 0x07 | 0x5E  |            | Numpad 6                                          |       |
-| 0x07 | 0x5F  |            | Numpad 7                                          |       |
-| 0x07 | 0x60  |            | Numpad 8                                          |       |
-| 0x07 | 0x61  |            | Numpad 9                                          |       |
-| 0x07 | 0x62  |            | Numpad 0                                          |       |
-| 0x07 | 0x63  |            | Numpad Del / Period                               |       |
-| 0x07 | 0x64  |            | Unknown                                           | < for german keyboards |
-| 0x07 | 0x65  |            | Menu (opens context menus)                        |       |
-| 0x07 | 0x66  |            | Power                                             |       |
-| 0x07 | 0x67  |            | Unknown                                           | Keyboard dependant special key |
-| 0x07 | 0x68  |            | Unknown                                           | Keyboard dependant special key |
-| 0x07 | 0x69  |            | Unknown                                           | Keyboard dependant special key |
-| 0x07 | 0x6A  |            | Unknown                                           | Keyboard dependant special key |
-| 0x07 | 0x6B  |            | Unknown                                           | Keyboard dependant special key |
-| 0x07 | 0x6C  |            | Unknown                                           | Keyboard dependant special key |
-| 0x07 | 0x6D  |            | Unknown                                           | Keyboard dependant special key |
-| 0x07 | 0x6E  |            | Unknown                                           | Keyboard dependant special key |
-| 0x07 | 0x6F  |            | Unknown                                           | Keyboard dependant special key |
-| 0x07 | 0x70  |            | Unknown                                           | Keyboard dependant special key |
-| 0x07 | 0x71  |            | Unknown                                           | Keyboard dependant special key |
-| 0x07 | 0x72  |            | Unknown                                           | Keyboard dependant special key |
-| 0x07 | 0x73  |            | Unknown                                           | Keyboard dependant special key |
-| 0x07 | 0x85  |            | Unknown                                           | Keyboard dependant special key |
-| 0x07 | 0x87  |            | Unknown                                           | Keyboard dependant special key |
-| 0x07 | 0x88  |            | Unknown                                           | Keyboard dependant special key |
-| 0x07 | 0x89  |            | Unknown                                           | Keyboard dependant special key |
-| 0x07 | 0x8A  |            | Unknown                                           | Keyboard dependant special key |
-| 0x07 | 0x8B  |            | Unknown                                           | Keyboard dependant special key |
-| 0x07 | 0x8C  |            | Unknown                                           | Keyboard dependant special key |
-| 0x07 | 0x92  |            | Unknown                                           | Keyboard dependant special key |
-| 0x07 | 0x93  |            | Unknown                                           | Keyboard dependant special key |
-| 0x07 | 0x94  |            | Unknown                                           | Keyboard dependant special key |
-| 0x07 | 0xE0  |            | Left Ctrl                                         |       |
-| 0x07 | 0xE1  |            | Left Shift                                        |       |
-| 0x07 | 0xE2  |            | Left Alt                                          |       |
-| 0x07 | 0xE3  |            | Left Windows                                      |       |
-| 0x07 | 0xE4  |            | Right Ctrl                                        |       |
-| 0x07 | 0xE5  |            | Right Shift / Fake Right Shift                    |       |
-| 0x07 | 0xE6  |            | Right Alt                                         |       |
-| 0x07 | 0xE7  |            | Right Windows                                     |       |
+| 0x07 | 0x28  |    0x1C    | Enter                                             |       |
+| 0x07 | 0x29  |    0x01    | Escape                                            |       |
+| 0x07 | 0x2A  |    0x0E    | Backspace                                         |       |
+| 0x07 | 0x2B  |    0x0F    | Tabstop (Tab)                                     |       |
+| 0x07 | 0x2C  |    0x39    | Spacebar (Space)                                  |       |
+| 0x07 | 0x2D  |    0x0C    | -                                                 | ß for german keyboards |
+| 0x07 | 0x2E  | 0x0D / 0xE010 | =                                                 | Acute (´) for german keyboards |
+| 0x07 | 0x2F  | 0x1A / 0xE011 | [                                                 | Ü for german keyboards |
+| 0x07 | 0x30  |    0x1B    | ]                                                 | + for german keyboards (located on the main keyboard) |
+| 0x07 | 0x31  |    0x2B    | \                                                 | # for german keyboards |
+| 0x07 | 0x32  |    0x2B    | Unknown                                           |       |
+| 0x07 | 0x33  |    0x27    | ;                                                 | Ö for german keyboards |
+| 0x07 | 0x34  | 0x28 / 0xE012 | "                                                 | Ä for german keyboards |
+| 0x07 | 0x35  | 0x29 / 0xE014 | ´                                                 | ^ for german keyboards |
+| 0x07 | 0x36  |    0x33    | ,                                                 |       |
+| 0x07 | 0x37  |    0x34    | .                                                 |       |
+| 0x07 | 0x38  |    0x35    | /                                                 | - for german keyboards (located on the main keyboard) |
+| 0x07 | 0x39  |    0x3A    | Capslock (Caps)                                   |       |
+| 0x07 | 0x3A  |    0x3B    | F1                                                |       |
+| 0x07 | 0x3B  |    0x3C    | F2                                                |       |
+| 0x07 | 0x3C  |    0x3D    | F3                                                |       |
+| 0x07 | 0x3D  |    0x3E    | F4                                                |       |
+| 0x07 | 0x3E  |    0x3F    | F5                                                |       |
+| 0x07 | 0x3F  |    0x40    | F6                                                |       |
+| 0x07 | 0x40  |    0x41    | F7                                                |       |
+| 0x07 | 0x41  |    0x42    | F8                                                |       |
+| 0x07 | 0x42  |    0x43    | F9                                                |       |
+| 0x07 | 0x43  |    0x44    | F10                                               |       |
+| 0x07 | 0x44  |    0x57    | F11                                               |       |
+| 0x07 | 0x45  |    0x58    | F12                                               |       |
+| 0x07 | 0x46  |   0xE037   | Print                                             |       |
+| 0x07 | 0x47  |    0x46    | Scroll                                            |       |
+| 0x07 | 0x48  | 0x45 / 0xE046 | Num or Pause/Break                               |       |
+| 0x07 | 0x49  |   0xE052   | Insert                                            |       |
+| 0x07 | 0x4A  |   0xE047   | Home                                              | Pos1 for german keyboards |
+| 0x07 | 0x4B  |   0xE049   | Page Up                                           |       |
+| 0x07 | 0x4C  |   0xE053   | Del                                               |       |
+| 0x07 | 0x4D  |   0xE04F   | End                                               |       |
+| 0x07 | 0x4E  |   0xE051   | Page Down                                         |       |
+| 0x07 | 0x4F  |   0xE04D   | Right arrow                                       |       |
+| 0x07 | 0x50  |   0xE04B   | Left arrow                                        |       |
+| 0x07 | 0x51  |   0xE050   | Down arrow                                        |       |
+| 0x07 | 0x52  |   0xE048   | Up arrow                                          |       |
+| 0x07 | 0x53  |   0xE045   | Num?                                              | Check this! |
+| 0x07 | 0x54  |   0xE035   | Numpad /                                          |       |
+| 0x07 | 0x55  |    0x37    | Numpad *                                          |       |
+| 0x07 | 0x56  |    0x4A    | Numpad -                                          |       |
+| 0x07 | 0x57  |    0x4E    | Numpad +                                          |       |
+| 0x07 | 0x58  |   0xE01C   | Numpad Enter                                      |       |
+| 0x07 | 0x59  |    0x4F    | Numpad 1                                          |       |
+| 0x07 | 0x5A  |    0x50    | Numpad 2                                          |       |
+| 0x07 | 0x5B  |    0x51    | Numpad 3                                          |       |
+| 0x07 | 0x5C  |    0x4B    | Numpad 4                                          |       |
+| 0x07 | 0x5D  |    0x4C    | Numpad 5                                          |       |
+| 0x07 | 0x5E  |    0x4D    | Numpad 6                                          |       |
+| 0x07 | 0x5F  |    0x47    | Numpad 7                                          |       |
+| 0x07 | 0x60  |    0x48    | Numpad 8                                          |       |
+| 0x07 | 0x61  |    0x49    | Numpad 9                                          |       |
+| 0x07 | 0x62  |    0x52    | Numpad 0                                          |       |
+| 0x07 | 0x63  |    0x53    | Numpad Del / Period                               |       |
+| 0x07 | 0x64  | 0x00 / 0x56 | Unknown                                           | < for german keyboards |
+| 0x07 | 0x65  |   0xE05D   | Menu (opens context menus)                        |       |
+| 0x07 | 0x66  |   0xE05E   | Power                                             |       |
+| 0x07 | 0x67  |    0x59    | Unknown                                           | Keyboard dependant special key |
+| 0x07 | 0x68  |    0x64    | Unknown                                           | Keyboard dependant special key |
+| 0x07 | 0x69  |    0x65    | Unknown                                           | Keyboard dependant special key |
+| 0x07 | 0x6A  |    0x66    | Unknown                                           | Keyboard dependant special key |
+| 0x07 | 0x6B  |    0x67    | Unknown                                           | Keyboard dependant special key |
+| 0x07 | 0x6C  |    0x68    | Unknown                                           | Keyboard dependant special key |
+| 0x07 | 0x6D  |    0x69    | Unknown                                           | Keyboard dependant special key |
+| 0x07 | 0x6E  |    0x6A    | Unknown                                           | Keyboard dependant special key |
+| 0x07 | 0x6F  |    0x6B    | Unknown                                           | Keyboard dependant special key |
+| 0x07 | 0x70  |    0x6C    | Unknown                                           | Keyboard dependant special key |
+| 0x07 | 0x71  |    0x6D    | Unknown                                           | Keyboard dependant special key |
+| 0x07 | 0x72  |    0x6E    | Unknown                                           | Keyboard dependant special key |
+| 0x07 | 0x73  |    0x76    | Unknown                                           | Keyboard dependant special key |
+| 0x07 | 0x85  |    0x7E    | Unknown                                           | Keyboard dependant special key |
+| 0x07 | 0x87  |    0x73    | Unknown                                           | Keyboard dependant special key |
+| 0x07 | 0x88  |    0x70    | Unknown                                           | Keyboard dependant special key |
+| 0x07 | 0x89  |    0x7D    | Unknown                                           | Keyboard dependant special key |
+| 0x07 | 0x8A  |    0x79    | Unknown                                           | Keyboard dependant special key |
+| 0x07 | 0x8B  |    0x7B    | Unknown                                           | Keyboard dependant special key |
+| 0x07 | 0x8C  |    0x5C    | Unknown                                           | Keyboard dependant special key |
+| 0x07 | 0x92  |    0x78    | Unknown                                           | Keyboard dependant special key |
+| 0x07 | 0x93  |    0x77    | Unknown                                           | Keyboard dependant special key |
+| 0x07 | 0x94  |    0x76    | Unknown                                           | Keyboard dependant special key |
+| 0x07 | 0xE0  |    0x1D    | Left Ctrl                                         |       |
+| 0x07 | 0xE1  |    0x2A    | Left Shift                                        |       |
+| 0x07 | 0xE2  |    0x38    | Left Alt                                          |       |
+| 0x07 | 0xE3  |   0xE05B   | Left Windows                                      |       |
+| 0x07 | 0xE4  |   0xE01D   | Right Ctrl                                        |       |
+| 0x07 | 0xE5  | 0x36 / 0xE036 | Right Shift / Fake Right Shift                    |       |
+| 0x07 | 0xE6  |   0xE038   | Right Alt                                         |       |
+| 0x07 | 0xE7  |   0xE05C   | Right Windows                                     |       |
 
 ### Mouse buttons
 
