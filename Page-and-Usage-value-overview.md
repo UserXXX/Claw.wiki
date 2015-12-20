@@ -90,7 +90,7 @@ The given key is the key, the scan code is mapped to on an american keyboard.
 | 0x07 | 0x50  |   0xE04B   | Left arrow                                        |       |
 | 0x07 | 0x51  |   0xE050   | Down arrow                                        |       |
 | 0x07 | 0x52  |   0xE048   | Up arrow                                          |       |
-| 0x07 | 0x53  |   0xE045   | Num?                                              | Check this! |
+| 0x07 | 0x53  |   0x0045   | Numlock                                           |       |
 | 0x07 | 0x54  |   0xE035   | Numpad /                                          |       |
 | 0x07 | 0x55  |    0x37    | Numpad *                                          |       |
 | 0x07 | 0x56  |    0x4A    | Numpad -                                          |       |
